@@ -12,6 +12,8 @@ Welcome to the page, below describes "How you can install the apache and configu
 Is active `sudo systemctl is-active apache2`
 Is enabled `sudo systemctl is-enabled apache2`
 
+**Validate if it is Installed , Up & Running in the browser**
+
 * Open the browser and hit the public IP address / domain name (if registered) , default Apache page with wording **it works** appear that means you've done till step successfully
 
 * Now, by default Apache hosts the website under a folder `var/www/html` where `index.html` file resides
