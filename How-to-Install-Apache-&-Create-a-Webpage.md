@@ -12,3 +12,27 @@ Welcome to the page, below describes "How you can install the apache and configu
 Is active `sudo systemctl is-active apache2`
 Is enabled `sudo systemctl is-enabled apache2`
 
+* Open the browser and hit the public IP address / domain name (if registered) , default Apache page with wording **it works** appear that means you've done till step successfully
+
+* Now, by default Apache hosts the website under a folder `var/www/html` where `index.html` file resides
+* Go to the /html directory with the help of the command `cd var/www/html` 
+* Type `ls -l` this will show you that index.html resides in the folder
+* Open the index.html in an editor, either vi or nano. I've used nano editor
+* Enter any HTML code, for example
+<html>
+<head>
+  <title> Pushpak's Hosting using Apache Webserver</title>
+</head>
+<body>
+<p1> APACHE </p1>
+  <p> I'm running this website on an Ubuntu Server server!. This is Pushpak Sharma</p>
+
+</body>
+</html>
+
+* Press ctrl+X and select Y and hit ENTER
+
+* Your hosting as per your HTML code is done
+* Now, go back to the browser and refresh the page
+
+ALL DONE !!
