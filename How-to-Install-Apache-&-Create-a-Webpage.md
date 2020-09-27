@@ -2,7 +2,7 @@ Welcome to the page, below describes "How you can install the apache and configu
 
 **Installing the Apache**
 
-* First, log into your Ubuntu machine and update your system packages using the _apt__ command 
+* First, log into your Ubuntu machine and update your system packages using the _apt_ command 
 `$ sudo apt update`
 
 * Once the update process is complete, install the Apache2 web server software into your machine by typing the command
